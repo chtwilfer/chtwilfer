@@ -1,9 +1,11 @@
 ![](https://github.com/chtwilfer/chtwilfer.github.io/blob/9673e1760c0e9ea10eccc99ad18da8500f569719/assets/images/pexels-antonio.jpg)
 
+
+
 # 👋 Hi there!
 Nice to meet you.....
 
-I am a Visionary Cloud Strategist & Tech Lead | Senior Cloud Platform Architect |30+ years Tech & Cloud | Ex-Military Leader | Engagement & Stakeholder Management | CGI Partner & Executive Consultant
+I am a Lead Architect | Trusted Advisor | Engagement Manager | Digital Strategy | Cloud Transformation | 30+ years Tech & Cloud | Ex-Military Leader | Ex-Head of IT Systems
 
 ***
 
@@ -25,7 +27,7 @@ Private
 - 🐕 I love dogs and 🐎 horses
 - ⛰️ I love hiking in the mountains
 - 🌊 I love the North Sea
-- 💂‍♂️ I love Great Britain
+- 💂‍♂️ I love Great Britain and Scotland
 
 I'm currently looking for new business & network contacts 👯!
 
