@@ -13,7 +13,7 @@ I am a Lead Architect | Trusted Advisor | Engagement Manager | Digital Strategy 
 
 Business
 - 👩‍💻 My name is Christian, but I also answer to my nickname **Twilfi** 😉
-- 🔗 My virtual blog is https://nextgencloudarchitecture.hashnode.dev/ and
+- 🔗 My virtual blog is https://nextgencloudarchitecture.twilfer.io and
 - 🔗 My virtual home is https://www.twilfer.io
 - 📫 You can reach me by email at c.twilfer@outlook.de
 - 🐤 You can find me on **LinkedIn** as www.linkedin.com/in/azurecris
