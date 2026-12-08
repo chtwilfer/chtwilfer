@@ -1,4 +1,4 @@
-![](https://github.com/chtwilfer/twilfer-io/blob/main/images/LinkedIN.png)
+![](https://github.com/chtwilfer/twilfer-io/blob/main/assets/img/LinkedIN.jpg)
 
 
 
